@@ -1,5 +1,5 @@
 {
- "erzeugt": "2026-12-23T18:00:21",
+ "erzeugt": "2026-12-30T18:00:20",
  "commit": "4e63aa3ba8e349fb62475c6f0fd44ed0cf873a7c",
  "veraltet_nach_tagen": 9,
  "mindest_live": 8,
@@ -11,29 +11,29 @@
   "statsmodels": "0.15.0"
  },
  "aktuell": {
-  "ursprung": "2026-12-23",
-  "zieltag": "2027-01-20",
+  "ursprung": "2026-12-30",
+  "zieltag": "2027-01-27",
   "art": "woche",
-  "prognose": 86.9928786814029,
-  "unten": 85.74745140815698,
-  "oben": 88.59280892314892,
-  "heute": 85.35303576656453,
+  "prognose": 85.05660818215239,
+  "unten": 83.81306359656102,
+  "oben": 86.6397620606042,
+  "heute": 83.31251731615198,
   "urteil": "Die Auslastung steigt voraussichtlich."
  },
  "quellen": [
   {
    "quelle": "divi",
-   "tag": "2026-12-23",
+   "tag": "2026-12-30",
    "url": "https://github.com/robert-koch-institut/Intensivkapazitaeten_und_COVID-19-Intensivbettenbelegung_in_Deutschland"
   },
   {
    "quelle": "influenza",
-   "tag": "2026-12-17",
+   "tag": "2026-12-24",
    "url": "https://github.com/robert-koch-institut/Influenzafaelle_in_Deutschland"
   },
   {
    "quelle": "are",
-   "tag": "2026-12-17",
+   "tag": "2026-12-24",
    "url": "https://github.com/robert-koch-institut/ARE-Konsultationsinzidenz"
   },
   {
@@ -43,7 +43,7 @@
   },
   {
    "quelle": "sari",
-   "tag": "2026-12-17",
+   "tag": "2026-12-24",
    "url": "https://github.com/robert-koch-institut/SARI-Hospitalisierungsinzidenz"
   }
  ],
@@ -4523,6 +4523,34 @@
   [
    "2026-12-23",
    85.353
+  ],
+  [
+   "2026-12-24",
+   84.9626
+  ],
+  [
+   "2026-12-25",
+   84.4651
+  ],
+  [
+   "2026-12-26",
+   84.1393
+  ],
+  [
+   "2026-12-27",
+   83.8841
+  ],
+  [
+   "2026-12-28",
+   83.6361
+  ],
+  [
+   "2026-12-29",
+   83.4018
+  ],
+  [
+   "2026-12-30",
+   83.3125
   ]
  ],
  "pruefung": [
@@ -5670,7 +5698,7 @@
    "unten": 81.7776387228677,
    "oben": 84.52795459442923,
    "heute": 83.88967938877158,
-   "wahr": null
+   "wahr": 83.31251731615198
   },
   {
    "ursprung": "2026-12-09",
@@ -5704,6 +5732,17 @@
    "oben": 88.59280892314892,
    "heute": 85.35303576656453,
    "wahr": null
+  },
+  {
+   "ursprung": "2026-12-30",
+   "zieltag": "2027-01-27",
+   "art": "woche",
+   "grund": "",
+   "prognose": 85.05660818215239,
+   "unten": 83.81306359656102,
+   "oben": 86.6397620606042,
+   "heute": 83.31251731615198,
+   "wahr": null
   }
  ],
  "bilanz_pruefung": {
@@ -5718,9 +5757,9 @@
   "bis": "2026-09-02"
  },
  "bilanz_live": {
-  "n_aufgeloest": 12,
-  "mae": 0.6752026502158337,
-  "mae_s0": 1.0762720632848755,
-  "abdeckung": 0.9166666666666666
+  "n_aufgeloest": 13,
+  "mae": 0.6438069402307113,
+  "mae_s0": 1.0378789870798544,
+  "abdeckung": 0.9230769230769231
  }
 }
